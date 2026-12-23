@@ -1,0 +1,6 @@
+{
+  "name": "Solar System Designer – مخطط المنظومات الشمسية",
+  "description": "Engineering tool for Solar PV system design, electrical load modeling, IEC-aligned sizing, cable drop checks, and safety validation in Arabic RTL and English LTR.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
